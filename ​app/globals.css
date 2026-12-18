@@ -1,0 +1,14 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  --bg-blush: #fff5f8;
+  --ink-plum: #3b0724;
+}
+
+body {
+  background: linear-gradient(180deg, #fff5f8 0%, #ffeef4 55%, #fff9fb 100%);
+  color: var(--ink-plum);
+  min-height: 100vh;
+}
